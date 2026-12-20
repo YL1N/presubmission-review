@@ -55,4 +55,6 @@ pip install pymupdf
 
 ## 许可证
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。使用或改编时请注明出处。
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。
